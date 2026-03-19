@@ -14,6 +14,7 @@ discovery:
             - .1.3.6.1.4.1.193.218.1.40 # { ericssonProducts 6672 } -- Ericsson 6672
             - .1.3.6.1.4.1.193.218.1.41 # { ericssonProducts 6274 } -- Ericsson 6274
             - .1.3.6.1.4.1.193.218.1.42 # { ericssonProducts 6675 } -- Ericsson 6675
+            - .1.3.6.1.4.1.193.218.1.47 # { ericssonProducts 6676 } -- Ericsson 6676
             - .1.3.6.1.4.1.193.218.1.43 # { ericssonProducts 6x71 } -- Ericsson 6371 and 6471
             - .1.3.6.1.4.1.193.218.1.44 # { ericssonProducts 6273 } -- Ericsson 6273
             - .1.3.6.1.4.1.193.218.1.45 # { ericssonProducts 6671 } -- Ericsson 6671
